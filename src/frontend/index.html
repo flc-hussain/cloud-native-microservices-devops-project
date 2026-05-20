@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cloud Native E-Commerce Platform</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Cloud Native E-Commerce Platform</h1>
+    <p>DevOps for Cloud Computing Final Lab Project</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Microservices Dashboard</h2>
+      <p>
+        This project demonstrates Docker containerization, Kubernetes orchestration,
+        Jenkins CI/CD pipeline, Git Flow, ConfigMaps, Secrets, and rolling deployments.
+      </p>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>User Service</h3>
+        <p>Handles user registration, login, profiles, and authentication.</p>
+        <span>Port: 3001</span>
+      </div>
+
+      <div class="card">
+        <h3>Product Service</h3>
+        <p>Manages product catalog, product details, inventory, and search.</p>
+        <span>Port: 3002</span>
+      </div>
+
+      <div class="card">
+        <h3>Order Service</h3>
+        <p>Processes customer orders and tracks order status.</p>
+        <span>Port: 3003</span>
+      </div>
+
+      <div class="card">
+        <h3>Notification Service</h3>
+        <p>Sends order confirmations, alerts, and system notifications.</p>
+        <span>Port: 3004</span>
+      </div>
+    </section>
+
+    <section class="table-section">
+      <h2>Deployment Environment Status</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Environment</th>
+            <th>Branch</th>
+            <th>Kubernetes Namespace</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Development</td>
+            <td>develop</td>
+            <td>development</td>
+            <td class="success">Active</td>
+          </tr>
+
+          <tr>
+            <td>Staging / QA</td>
+            <td>staging</td>
+            <td>staging</td>
+            <td class="success">Active</td>
+          </tr>
+
+          <tr>
+            <td>Production</td>
+            <td>production</td>
+            <td>production</td>
+            <td class="success">Active</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with GitHub, Docker, Docker Hub, Kubernetes, Minikube, and Jenkins.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

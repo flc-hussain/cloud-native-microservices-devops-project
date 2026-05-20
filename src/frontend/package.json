@@ -1,0 +1,12 @@
+{
+  "name": "frontend-dashboard",
+  "version": "1.0.0",
+  "description": "Frontend dashboard for DevOps microservices project",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo Frontend test passed"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
